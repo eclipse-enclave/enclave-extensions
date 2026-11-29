@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: MIT
+schemaVersion: "1"
+kind: mixin
+name: jdk-temurin-27
+displayName: Eclipse Temurin JDK 27 (current non-LTS)
+description: Eclipse Temurin JDK 27 from the Adoptium apt repository
+defaultEnabled: false
+priority: 40
+needsRoot: true
+failOnInstallError: true
