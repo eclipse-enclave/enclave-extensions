@@ -1,0 +1,26 @@
+# SPDX-License-Identifier: MIT
+schemaVersion: "1"
+kind: mixin
+name: gradle-dev
+displayName: Gradle
+description: Gradle 9.9.0 with Maven Central / Gradle Plugin Portal egress and a per-project Gradle user home cache (needs a feature providing a jdk)
+defaultEnabled: false
+priority: 50
+needsRoot: true
+failOnInstallError: true
+environment:
+  variables:
+    GRADLE_HOME: /opt/gradle
+    GRADLE_USER_HOME: /opt/enclave-cache/gradle
+caches:
+  - name: gradle-user-home
+    target: /opt/enclave-cache/gradle
+network:
+  allowedDomains:
+    - repo.maven.apache.org
+    - repo1.maven.org
+    - plugins.gradle.org
+    - plugins-artifacts.gradle.org
+    # Gradle Wrapper distribution download (./gradlew)
+    - services.gradle.org
+    - downloads.gradle.org
