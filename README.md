@@ -66,15 +66,17 @@ for more information.
 | [amp](tools/amp) | Experimental | Sourcegraph's [Amp](https://ampcode.com/) coding agent CLI, installed checksum-verified from upstream storage, with its self-updater blocked and remote-control paths disabled by default |
 | [mistral-vibe](tools/mistral-vibe) | Experimental | Mistral's [Vibe](https://github.com/mistralai/mistral-vibe) coding assistant CLI, installed with Mistral's installer. A built-in tool of core Enclave until it moved here |
 
-| Feature | Status | What it is |
-|---------|--------|------------|
-| [vnc](features/vnc) | Experimental | Contained GUI: a virtual X display with a fullscreened Chromium, served over VNC, plus an `enclave vnc-viewer` host command |
-| [enclave-dev](features/enclave-dev) | Experimental | Go linters at the versions Enclave's CI pins, for developing Enclave itself. Use with core's `golang-dev` |
-| [deb-dev](features/deb-dev) | Experimental | Debian packaging tools: `debhelper`, `fakeroot`, `lintian` |
-| [rpm-dev](features/rpm-dev) | Experimental | RPM packaging tools: `rpmbuild` |
+| Feature                                   | Status       | What it is                                                                                                              |
+|-------------------------------------------|--------------|-------------------------------------------------------------------------------------------------------------------------|
+| [vnc](features/vnc)                       | Experimental | Contained GUI: a virtual X display with a fullscreened Chromium, served over VNC, plus an `enclave vnc-viewer` host command |
+| [enclave-dev](features/enclave-dev)       | Experimental | Go linters at the versions Enclave's CI pins, for developing Enclave itself. Use with core's `golang-dev`               |
+| [deb-dev](features/deb-dev)               | Experimental | Debian packaging tools: `debhelper`, `fakeroot`, `lintian`                                                              |
+| [rpm-dev](features/rpm-dev)               | Experimental | RPM packaging tools: `rpmbuild`                                                                                         |
 | [playwright-mcp](features/playwright-mcp) | Experimental | Playwright MCP server with Chromium, registered with Claude Code. Replaces core's `playwright` feature and `--playwright-mcp` |
-| [shell-extras](features/shell-extras) | Experimental | zsh with oh-my-zsh, and bash-completion |
-| [debug-tools](features/debug-tools) | Experimental | Debugging and tracing tools: `gdb`, `strace`, `ltrace`, `valgrind`, `tcpdump`, `sysstat` |
+| [shell-extras](features/shell-extras)     | Experimental | zsh with oh-my-zsh, and bash-completion                                                                                 |
+| [debug-tools](features/debug-tools)       | Experimental | Debugging and tracing tools: `gdb`, `strace`, `ltrace`, `valgrind`, `tcpdump`, `sysstat`                                |
+| [jdk-temurin-25](features/jdk-temurin-25) | Experimental | Temurin JDK-25 (lts)                                                                                                    |
+| [jdk-temurin-27](features/jdk-temurin-27) | Experimental | Temurin JDK-27                                                                                                          |
 
 Experimental means what it says: each one gets thinner testing than a
 built-in tool, and has rough edges written down in its own README. Read that
