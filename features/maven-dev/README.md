@@ -18,6 +18,6 @@ enclave --features +jdk-temurin-25,+maven-dev
   per-project cache `m2`. `~/.m2/settings.xml` is not cached.
   `--no-cache` starts empty, `enclave cleanup --keep cache` keeps it.
 - **Maven Wrapper:** `./mvnw` works if the wrapper distribution can be
-  downloaded from Maven Central (allowed) – otherwise use `mvn`.
+  downloaded from Maven Central (allowed). Otherwise use `mvn`.
 - **Limitations:** a project setting `-Dmaven.repo.local` bypasses the
   cache. Version bump = edit `MAVEN_VERSION` and rebuild.

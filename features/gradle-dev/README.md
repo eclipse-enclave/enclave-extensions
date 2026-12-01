@@ -18,8 +18,8 @@ enclave --features +jdk-temurin-25,+gradle-dev
 - **Toolchains:** auto-download is switched off
   (`org.gradle.java.installations.auto-download=false` in
   `~/.gradle/gradle.properties`, written once at start). Toolchains
-  resolve against the JDKs from the `jdk-temurin-*` features under `/usr/lib/jvm`
-  – enable every version your build asks for.
+  resolve against the JDKs from the `jdk-temurin-*` features under `/usr/lib/jvm`.
+  Enable every version your build asks for.
 - **Persistence:** `~/.gradle` is the per-project cache `gradle`
   (dependency cache, wrapper distributions, gradle.properties). `--no-cache` starts empty.
 - **Gradle Wrapper:** `./gradlew` downloads its pinned distribution once
