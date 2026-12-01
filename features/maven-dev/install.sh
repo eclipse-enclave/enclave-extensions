@@ -22,5 +22,3 @@ ln -sfn /opt/maven/bin/mvn /usr/local/bin/mvn
 # created as root, leaving ~/.m2/settings.xml unwritable for the agent.
 agent_home="$(getent passwd agent | cut -d: -f6)"
 install -d -o agent -g "$(id -gn agent)" "$agent_home/.m2"
-
-rm -rf /var/lib/apt/lists/*

@@ -17,5 +17,3 @@ mkdir -p /opt
 unzip -q "$tmp/$ZIP" -d /opt
 ln -sfn "/opt/gradle-${GRADLE_VERSION}" /opt/gradle
 ln -sfn /opt/gradle/bin/gradle /usr/local/bin/gradle
-
-rm -rf /var/lib/apt/lists/*
