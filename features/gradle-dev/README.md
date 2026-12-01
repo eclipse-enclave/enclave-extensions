@@ -4,7 +4,7 @@ Gradle 9.9.0, installed at image build time from services.gradle.org
 (SHA-256 checked). Needs a JDK feature:
 
 ```
-enclave --features +jdk-temurin-25,+gradle-dev
+enclave --features +jdk-temurin-25,+jdk-temurin-27,+gradle-dev
 ```
 
 - **Credentials:** none.

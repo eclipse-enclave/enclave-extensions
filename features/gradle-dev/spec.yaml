@@ -3,7 +3,7 @@ schemaVersion: "1"
 kind: mixin
 name: gradle-dev
 displayName: Gradle
-description: Gradle 9.9.0 with Maven Central / Gradle Plugin Portal egress and a per-project Gradle user home cache (needs a temurin-* feature)
+description: Gradle 9.9.0 with Maven Central / Gradle Plugin Portal egress and a per-project Gradle user home cache (needs a feature providing a jdk)
 defaultEnabled: false
 priority: 50
 needsRoot: true
