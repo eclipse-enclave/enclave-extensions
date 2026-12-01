@@ -3,7 +3,7 @@ schemaVersion: "1"
 kind: mixin
 name: maven-dev
 displayName: Apache Maven
-description: Apache Maven 3.9.16 with Maven Central egress and a per-project local repository cache (needs a temurin-* feature)
+description: Apache Maven 3.9.16 with Maven Central egress and a per-project local repository cache (needs a feature providing a jdk)
 defaultEnabled: false
 priority: 50
 needsRoot: true
