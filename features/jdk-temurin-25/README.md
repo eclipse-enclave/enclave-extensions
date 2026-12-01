@@ -1,9 +1,10 @@
-# temurin-25
+# jdk-temurin-25
 
 Eclipse Temurin JDK 25 (LTS), installed at image build time from the
 Adoptium apt repository. No downloads at sandbox runtime.
 
-```
+```bash
+enclave features add eclipse-enclave/enclave-extensions --name jdk-temurin-25
 enclave --features +jdk-temurin-25
 ```
 

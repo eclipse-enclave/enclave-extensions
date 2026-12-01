@@ -1,9 +1,10 @@
-# temurin-27
+# jdk-temurin-27
 
 Eclipse Temurin JDK 27 (current non-LTS), installed at image build time from the
 Adoptium apt repository. No downloads at sandbox runtime.
 
-```
+```bash
+enclave features add eclipse-enclave/enclave-extensions --name jdk-temurin-27
 enclave --features +jdk-temurin-27
 ```
 
