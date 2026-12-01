@@ -5,10 +5,6 @@
 #
 # SPDX-License-Identifier: MIT
 
-# Install the Go linters Enclave's CI runs, in the user tool prefix. The
-# pinned versions below must match scripts/install-go-linters.sh in
-# eclipse-enclave/enclave: bump both together.
-
 # Sourced at sandbox start. Points JAVA_HOME at the active `java`
 # (update-alternatives default) unless the user already set it.
 if [ -z "${JAVA_HOME:-}" ] && command -v java >/dev/null 2>&1; then
