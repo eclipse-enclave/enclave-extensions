@@ -17,3 +17,6 @@ enclave --features +jdk-temurin-27
   repositories are not allowlisted by this feature.
 - **Persistence:** baked into the image; version updates need a rebuild.
 - **Limitations:** requires a Debian/Ubuntu base image supported by Adoptium.
+  With `--network-log=requests` or `full`, Java does not trust the Enclave
+  gateway CA (it ignores `SSL_CERT_FILE`), so HTTPS from Maven, Gradle, or other
+  Java clients fails with `PKIX path building failed`.
