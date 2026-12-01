@@ -1,0 +1,32 @@
+# Copyright (C) 2026 EclipseSource GmbH and others.
+#
+# This program and the accompanying materials are made available under the
+# terms of the MIT License, which is available in the project root.
+#
+# SPDX-License-Identifier: MIT
+
+schemaVersion: "1"
+kind: mixin
+name: gradle-dev
+displayName: Gradle
+description: Gradle 9.9.0 with Maven Central / Gradle Plugin Portal egress and a per-project Gradle user home cache (needs a feature providing a jdk)
+defaultEnabled: false
+priority: 50
+needsRoot: true
+failOnInstallError: true
+environment:
+  variables:
+    GRADLE_HOME: /opt/gradle
+caches:
+  # relative to the container home (/home/agent)
+  - name: gradle
+    target: .gradle
+network:
+  allowedDomains:
+    - repo.maven.apache.org
+    - repo1.maven.org
+    - plugins.gradle.org
+    - plugins-artifacts.gradle.org
+    # Gradle Wrapper distribution download (./gradlew)
+    - services.gradle.org
+    - downloads.gradle.org
