@@ -6,10 +6,6 @@
 #
 # SPDX-License-Identifier: MIT
 
-# Install the Go linters Enclave's CI runs, in the user tool prefix. The
-# pinned versions below must match scripts/install-go-linters.sh in
-# eclipse-enclave/enclave: bump both together.
-
 # Installs Eclipse Temurin JDK 27 at image build time (runs as root).
 set -euo pipefail
 
