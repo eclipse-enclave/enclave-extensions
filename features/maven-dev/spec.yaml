@@ -11,11 +11,10 @@ failOnInstallError: true
 environment:
   variables:
     MAVEN_HOME: /opt/maven
-    # MAVEN_ARGS is read by mvn (and ./mvnw) since Maven 3.9.0
-    MAVEN_ARGS: -Dmaven.repo.local=/opt/enclave-cache/m2
 caches:
-  - name: m2-repository
-    target: /opt/enclave-cache/m2
+  # relative to the container home (/home/agent)
+  - name: m2
+    target: .m2/repository
 network:
   allowedDomains:
     - repo.maven.apache.org

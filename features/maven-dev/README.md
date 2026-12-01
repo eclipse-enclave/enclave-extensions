@@ -12,10 +12,10 @@ enclave --features +jdk-temurin-25,+maven-dev
 - **Egress (runtime):** `repo.maven.apache.org`, `repo1.maven.org`.
   Other repositories (company Nexus/Artifactory, JitPack, Google …) must be
   added to the allowlist in your own config.
-- **Persistence:** the local repository lives in the per-project cache
-  `m2-repository` (`/opt/enclave-cache/m2`, set via `MAVEN_ARGS`).
+- **Persistence:** the local repository `~/.m2/repository` is the
+  per-project cache `m2`. `~/.m2/settings.xml` is not cached.
   `--no-cache` starts empty, `enclave cleanup --keep cache` keeps it.
 - **Maven Wrapper:** `./mvnw` works if the wrapper distribution can be
   downloaded from Maven Central (allowed) – otherwise use `mvn`.
-- **Limitations:** a project setting `-Dmaven.repo.local` itself overrides
-  the cache location. Version bump = edit `MAVEN_VERSION` and rebuild.
+- **Limitations:** a project setting `-Dmaven.repo.local` bypasses the
+  cache. Version bump = edit `MAVEN_VERSION` and rebuild.

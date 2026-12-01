@@ -18,4 +18,9 @@ tar -xzf "$tmp/$TGZ" -C /opt
 ln -sfn "/opt/apache-maven-${MAVEN_VERSION}" /opt/maven
 ln -sfn /opt/maven/bin/mvn /usr/local/bin/mvn
 
+# The m2 cache is mounted at ~/.m2/repository. A missing parent would be
+# created as root, leaving ~/.m2/settings.xml unwritable for the agent.
+agent_home="$(getent passwd agent | cut -d: -f6)"
+install -d -o agent -g "$(id -gn agent)" "$agent_home/.m2"
+
 rm -rf /var/lib/apt/lists/*

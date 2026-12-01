@@ -11,10 +11,10 @@ failOnInstallError: true
 environment:
   variables:
     GRADLE_HOME: /opt/gradle
-    GRADLE_USER_HOME: /opt/enclave-cache/gradle
 caches:
-  - name: gradle-user-home
-    target: /opt/enclave-cache/gradle
+  # relative to the container home (/home/agent)
+  - name: gradle
+    target: .gradle
 network:
   allowedDomains:
     - repo.maven.apache.org
