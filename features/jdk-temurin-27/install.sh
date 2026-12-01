@@ -1,4 +1,15 @@
 #!/usr/bin/env bash
+# Copyright (C) 2026 EclipseSource GmbH and others.
+#
+# This program and the accompanying materials are made available under the
+# terms of the MIT License, which is available in the project root.
+#
+# SPDX-License-Identifier: MIT
+
+# Install the Go linters Enclave's CI runs, in the user tool prefix. The
+# pinned versions below must match scripts/install-go-linters.sh in
+# eclipse-enclave/enclave: bump both together.
+
 # Installs Eclipse Temurin JDK 27 at image build time (runs as root).
 set -euo pipefail
 
