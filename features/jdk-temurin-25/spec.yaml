@@ -11,6 +11,6 @@ name: jdk-temurin-25
 displayName: Eclipse Temurin JDK 25 (LTS)
 description: Eclipse Temurin JDK 25 from the Adoptium apt repository
 defaultEnabled: false
-priority: 40
+priority: 70
 needsRoot: true
 failOnInstallError: true
