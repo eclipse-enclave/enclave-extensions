@@ -75,6 +75,8 @@ for more information.
 | [playwright-mcp](features/playwright-mcp) | Experimental | Playwright MCP server with Chromium, registered with Claude Code. Replaces core's `playwright` feature and `--playwright-mcp` |
 | [shell-extras](features/shell-extras) | Experimental | zsh with oh-my-zsh, and bash-completion |
 | [debug-tools](features/debug-tools) | Experimental | Debugging and tracing tools: `gdb`, `strace`, `ltrace`, `valgrind`, `tcpdump`, `sysstat` |
+| [maven-dev](features/maven-dev) | Experimental | Apache Maven with Maven Central egress and a per-project `~/.m2/repository` cache. Needs a JDK feature, e.g. `jdk-temurin-25` |
+| [gradle-dev](features/gradle-dev) | Experimental | Gradle with Maven Central and Gradle Plugin Portal egress and a per-project `~/.gradle` cache. Needs a JDK feature, e.g. `jdk-temurin-25` |
 
 Experimental means what it says: each one gets thinner testing than a
 built-in tool, and has rough edges written down in its own README. Read that

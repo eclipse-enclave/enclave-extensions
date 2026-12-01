@@ -3,8 +3,10 @@
 Gradle 9.9.0, installed at image build time from services.gradle.org
 (SHA-256 checked). Needs a JDK feature:
 
-```
-enclave --features +jdk-temurin-25,+jdk-temurin-27,+gradle-dev
+```bash
+enclave features add eclipse-enclave/enclave-extensions --name jdk-temurin-25
+enclave features add eclipse-enclave/enclave-extensions --name gradle-dev
+enclave --features +jdk-temurin-25,+gradle-dev
 ```
 
 - **Credentials:** none.

@@ -3,7 +3,9 @@
 Apache Maven 3.9.16, installed at image build time from archive.apache.org
 (SHA-512 checked). Needs a JDK feature:
 
-```
+```bash
+enclave features add eclipse-enclave/enclave-extensions --name jdk-temurin-25
+enclave features add eclipse-enclave/enclave-extensions --name maven-dev
 enclave --features +jdk-temurin-25,+maven-dev
 ```
 
