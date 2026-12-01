@@ -18,10 +18,8 @@ KEYRING=/etc/apt/keyrings/adoptium.gpg
 LIST=/etc/apt/sources.list.d/adoptium.list
 
 export DEBIAN_FRONTEND=noninteractive
-apt-get update
-apt-get install -y --no-install-recommends wget gpg ca-certificates
 
-# Adoptium repo is shared by all temurin-* features; add it only once.
+# Adoptium repo is shared by all jdk-temurin-* features; add it only once.
 if [ ! -f "$LIST" ]; then
   install -d -m 0755 /etc/apt/keyrings
   wget -qO- https://packages.adoptium.net/artifactory/api/gpg/key/public \
@@ -33,7 +31,7 @@ fi
 
 apt-get install -y --no-install-recommends "temurin-${JDK_VERSION}-jdk"
 
-# Arch-independent path, e.g. /usr/lib/jvm/temurin-21
+# Arch-independent path, e.g. /usr/lib/jvm/temurin-25
 real="$(ls -d /usr/lib/jvm/temurin-${JDK_VERSION}-jdk-* | head -n1)"
 ln -sfn "$real" "/usr/lib/jvm/temurin-${JDK_VERSION}"
 
